@@ -1,0 +1,23 @@
+package br.com.a3.gestaoprojetos.model;
+
+public enum StatusTarefa {
+    PENDENTE("Pendente"),
+    EM_ANDAMENTO("Em andamento"),
+    CONCLUIDA("Concluida"),
+    ATRASADA("Atrasada");
+
+    private final String descricao;
+
+    StatusTarefa(String descricao) {
+        this.descricao = descricao;
+    }
+
+    public String getDescricao() {
+        return descricao;
+    }
+
+    @Override
+    public String toString() {
+        return descricao;
+    }
+}
