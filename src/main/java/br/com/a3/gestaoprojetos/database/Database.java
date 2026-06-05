@@ -100,6 +100,7 @@ public class Database {
     }
 
     private static void popularDadosIniciais(Statement statement) throws SQLException {
+        // Dados iniciais para a apresentacao e para testar sem precisar cadastrar tudo do zero.
         var resultSet = statement.executeQuery("SELECT COUNT(*) AS total FROM usuarios");
         if (resultSet.next() && resultSet.getInt("total") > 0) {
             return;

@@ -7,6 +7,7 @@ import java.awt.BorderLayout;
 public class MainFrame extends JFrame {
     public MainFrame() {
         setTitle("Sistema de Gestao de Projetos e Equipes");
+        // Tamanho escolhido para caber bem na tela do notebook durante a apresentacao.
         setSize(1100, 720);
         setLocationRelativeTo(null);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);

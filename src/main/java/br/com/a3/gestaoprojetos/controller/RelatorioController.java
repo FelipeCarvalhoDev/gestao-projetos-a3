@@ -19,6 +19,7 @@ public class RelatorioController {
             List<Tarefa> tarefas = tarefaRepository.listarPorProjeto(projeto.getId());
             long total = tarefas.size();
             long concluidas = tarefas.stream().filter(t -> t.getStatus() == StatusTarefa.CONCLUIDA).count();
+            // Considera atrasada quando o prazo passou e a tarefa ainda nao foi concluida.
             long atrasadas = tarefas.stream()
                 .filter(t -> t.getStatus() != StatusTarefa.CONCLUIDA && t.getPrazo().isBefore(LocalDate.now()))
                 .count();
