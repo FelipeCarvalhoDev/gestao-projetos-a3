@@ -1,24 +1,22 @@
 # Roteiro rapido de apresentacao
 
-## 1. Estrutura clara
+Formato escolhido: gravacao de tela com demonstracao do sistema funcionando, sem uso de slides.
 
-Inicio: apresentar o problema e o objetivo do sistema.
+## 1. Abertura
 
-Meio: explicar rapidamente as tecnologias e mostrar a demonstracao pratica.
+Este e o Sistema de Gestao de Projetos e Equipes, desenvolvido em Java para a atividade A3. O objetivo e centralizar o controle de usuarios, projetos, equipes, tarefas, prazos e relatorios.
 
-Final: concluir com os resultados, aprendizados e link do GitHub.
+## 2. Contexto
 
-## 2. Contextualizacao
+O projeto surgiu da necessidade de organizar melhor as informacoes de um projeto. Quando usuarios, equipes, tarefas e prazos ficam separados, o acompanhamento das entregas fica mais dificil.
 
-O projeto surgiu da necessidade de organizar melhor projetos, equipes, tarefas, prazos e responsaveis. Em muitos trabalhos, essas informacoes ficam espalhadas, o que dificulta o acompanhamento das entregas e a divisao de responsabilidades.
+Por isso, a proposta foi criar uma aplicacao simples para reunir essas informacoes em um unico sistema.
 
-A proposta foi desenvolver um sistema simples, em Java, para centralizar esses dados e facilitar a gestao dos projetos.
+## 3. Tecnologias
 
-## 3. Desenvolvimento
+O sistema foi desenvolvido em Java, com interface grafica em Swing, banco de dados SQLite, conexao JDBC, Maven e organizacao no padrao MVC.
 
-O sistema foi desenvolvido usando Java, Swing, SQLite, JDBC, Maven e o padrao MVC.
-
-O MVC foi usado para separar as responsabilidades:
+De forma resumida:
 
 - `model`: representa os dados principais do sistema.
 - `view`: contem as telas feitas com Swing.
@@ -27,32 +25,32 @@ O MVC foi usado para separar as responsabilidades:
 
 ## 4. Demonstracao pratica
 
-1. Abrir o projeto no NetBeans.
-2. Executar a classe `br.com.a3.gestaoprojetos.Main`.
-3. Mostrar que o sistema inicia criando o banco SQLite automaticamente.
-4. Apresentar as abas principais:
+Durante a gravacao, mostrar:
+
+1. O sistema aberto no NetBeans ou ja em execucao.
+2. As abas principais:
    - Usuarios
    - Projetos
    - Equipes
    - Tarefas
    - Relatorios
-5. Cadastrar um usuario novo.
-6. Cadastrar ou editar um projeto e escolher o gerente responsavel.
-7. Criar uma equipe, selecionar membros e vincular a um projeto.
-8. Criar uma tarefa com prazo, projeto e responsavel.
-9. Abrir a aba de relatorios e gerar o desempenho dos projetos.
+3. Um cadastro ou edicao simples de usuario.
+4. Um projeto com gerente responsavel.
+5. Uma equipe com membros e projeto vinculado.
+6. Uma tarefa com prazo, status, projeto e responsavel.
+7. O relatorio de desempenho.
 
 ## 5. Resultados e conclusoes
 
-O resultado final foi uma aplicacao desktop funcional, com interface grafica e banco de dados. O sistema permite cadastrar, listar, editar e excluir usuarios, projetos, equipes e tarefas, alem de gerar um relatorio de desempenho por projeto.
+O resultado final foi uma aplicacao desktop funcional, com interface grafica e banco de dados. O sistema permite cadastrar, listar, editar e excluir usuarios, projetos, equipes e tarefas, alem de gerar relatorios de desempenho.
 
 O projeto atende aos requisitos principais da atividade e tambem inclui diferenciais, como uso de banco de dados e interface grafica.
 
-## 6. Contribuicao individual
+## 6. Fechamento
 
-Como o trabalho foi desenvolvido individualmente, todas as etapas ficaram sob minha responsabilidade: levantamento dos requisitos, planejamento, desenvolvimento, testes, documentacao e publicacao no GitHub.
+Com isso, o sistema demonstra a aplicacao de programacao orientada a objetos, MVC, CRUD, banco de dados e interface grafica. O codigo-fonte foi publicado no GitHub com instrucoes de execucao.
 
-## 7. Perguntas antecipadas
+## Perguntas antecipadas
 
 Possiveis perguntas:
 
@@ -61,19 +59,6 @@ Possiveis perguntas:
 - O sistema salva dados? Sim, os dados ficam armazenados no arquivo `gestao_projetos.db`.
 - O sistema tem login? Nesta versao, o foco ficou nos cadastros, vinculos, tarefas e relatorios.
 - O que poderia melhorar futuramente? Login com permissao por perfil, filtros, telas mais completas e criptografia de senha.
-
-## 8. Apresentacao visual
-
-Sugestao de slides:
-
-1. Titulo do projeto.
-2. Problema identificado.
-3. Objetivo da solucao.
-4. Tecnologias utilizadas.
-5. Arquitetura MVC.
-6. Prints ou demonstracao do sistema.
-7. Resultados e aprendizados.
-8. Link do GitHub.
 
 ## Observacoes para explicar
 
